@@ -1,0 +1,5 @@
+__mail_packages:
+  - postfix
+#  - postfixadmin
+
+

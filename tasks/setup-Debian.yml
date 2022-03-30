@@ -1,0 +1,9 @@
+---
+- name: Update apt cache.
+  apt: update_cache=yes cache_valid_time=3600
+
+- name: Ensure Package is installerd is installed on Debian.
+  apt: "name={{ mail_packages }} state={{ mail_packages_state }}"
+
+
+
